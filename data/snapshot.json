@@ -339,21 +339,21 @@
           "v": 22595746.745545145
         }
       ],
-      "change_24h_pct": 2.9415020893024044,
+      "change_24h_pct": 0.4453140467341155,
       "indicators": {
         "rsi14_1h": 52.034171220183666,
         "sma20_1h": 0.93270115,
         "sma50_1h": null
       },
-      "price_usd": 0.948726,
-      "volume_24h_usd": 22782233.51532881
+      "price_usd": 0.930996,
+      "volume_24h_usd": 22368572.209407967
     },
     "BIO": {
       "candles_1h": [],
-      "change_24h_pct": 15.437971377010328,
+      "change_24h_pct": 9.193557954957711,
       "indicators": {},
-      "price_usd": 0.01270115,
-      "volume_24h_usd": 9002742.527811283
+      "price_usd": 0.01231897,
+      "volume_24h_usd": 8202969.986964463
     },
     "BTC": {
       "candles_1h": [
@@ -694,14 +694,14 @@
           "v": 30313431693.936924
         }
       ],
-      "change_24h_pct": 5.410231178114275,
+      "change_24h_pct": 1.9254666724750977,
       "indicators": {
         "rsi14_1h": 51.490586892980026,
         "sma20_1h": 44992.3,
         "sma50_1h": null
       },
-      "price_usd": 46113.0,
-      "volume_24h_usd": 30628716810.495037
+      "price_usd": 44760.0,
+      "volume_24h_usd": 29887518516.317024
     },
     "ETH": {
       "candles_1h": [
@@ -1042,30 +1042,30 @@
           "v": 12924389651.253136
         }
       ],
-      "change_24h_pct": 10.33003359136483,
+      "change_24h_pct": 5.805355541699771,
       "indicators": {
         "rsi14_1h": 63.21130044777381,
         "sma20_1h": 1398.5005,
         "sma50_1h": null
       },
-      "price_usd": 1489.43,
-      "volume_24h_usd": 12991678426.262056
+      "price_usd": 1433.89,
+      "volume_24h_usd": 13167609085.017927
     },
     "HYPE": {
       "candles_1h": [],
-      "change_24h_pct": 3.1454059611117113,
+      "change_24h_pct": -1.4372477348146189,
       "indicators": {},
-      "price_usd": 64.95,
-      "volume_24h_usd": 929713070.8529135
+      "price_usd": 62.65,
+      "volume_24h_usd": 919274028.6929507
     },
     "ONDO": {
       "candles_1h": [],
-      "change_24h_pct": 7.1832947372191995,
+      "change_24h_pct": 3.4063022631753195,
       "indicators": {},
-      "price_usd": 0.212855,
-      "volume_24h_usd": 52123940.12688003
+      "price_usd": 0.20582,
+      "volume_24h_usd": 51450797.265031785
     }
   },
-  "generated_at": "2026-12-17T20:45:20Z",
+  "generated_at": "2026-12-17T23:54:53Z",
   "recent_alerts": []
 }
